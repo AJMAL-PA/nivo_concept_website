@@ -4,24 +4,20 @@ import usePluginInit from '../hooks/usePluginInit';
 
 const testimonials = [
   {
-    quote: 'Extremely happy with the redesign of my residence by NIVO Concepts. The team truly understood my requirements and transformed my home beautifully. Their attention to detail, creativity, and professionalism were impressive throughout the process.',
-    author: 'sufiyan pt'
+    quote: 'Working with "Nivo concepts"was a wonderful experience. From the initial consultation to the final styling, they listened carefully to what I wanted and brought my ideas to life with such creativity and precision. They managed to blend modern aesthetics with comfort perfectly, making my home feel warm and elegant.\nI highly recommend " Nivo Concepts "to anyone seeking professional and personalized interior design services.',
+    author: 'Rafeeda K'
   },
   {
-    quote: 'Working with NIVO Concepts has been an outstanding experience. Their design team brings exceptional creativity, clarity, and precision to every project. Detailing and drawings provided by NIVO are always well-structured and practical, making execution smooth. They are one of the most reliable design partners we have worked with.',
-    author: 'Muhammed Unais'
+    quote: 'Trusted team, good communication\nThe NIVO team always kept us informed and responded quickly to every question. We felt confident throughout the project. They are truly among the top architects in Calicut.',
+    author: 'Mohammed Fahad'
   },
   {
-    quote: 'One of the best architecture firms in Calicut! We approached them for designing our dream home, and the experience was amazing. Their team is highly professional, and their PMC support made the entire process stress-free. Highly recommended for quality work!',
-    author: 'sagar sivan'
+    quote: 'Affordable and quality service\nWe were working on a tight budget, but NIVO still gave us a stylish and well-planned design. Very open to changes and easy to work with. Best budget-friendly architects in Calicut.',
+    author: 'Fathima Fidha'
   },
   {
-    quote: 'NIVO gave us a stunning modern front elevation and made sure the interiors matched our vibe. Very happy with the final output. They are known for beautiful home designs in Kerala for a reason.',
-    author: 'mhd shahil'
-  },
-  {
-    quote: 'Best architecture firm in Calicut! NIVO CONCEPTS designed our home just the way we imagined. Clean layout, beautiful interiors, and smart planning. The team was very helpful from start to finish. Highly recommend for anyone looking for custom home design in Kerala.',
-    author: 'Sinan TM'
+    quote: 'I\'m currently building my house, and I\'m really happy with the design and planning by NIVO. They visited our site several times to understand our needs and space. The design they provided matched our vision perfectly—practical and aesthetically pleasing. open to suggestions, and guided us with their expertise. Overall, very satisfied with their work so far.',
+    author: 'Aneesh Km'
   }
 ];
 
