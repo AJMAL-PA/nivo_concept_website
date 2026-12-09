@@ -41,7 +41,6 @@ const CountUp = ({ to, speed = 2000 }) => {
 
 const team = [
   { name: 'Lazim', role: 'CEO & Founder', img: '/images/team/lazim.jpg' },
-  { name: 'Sinan Ali', role: 'Managing Partner & Chief Consultant', img: '/images/team/sinan.jpg' },
   { name: 'Badaru Zaman', role: 'Chief Designer (Architect)', img: '/images/team/zaman.jpg' },
   { name: 'Fayas', role: 'Senior Architect', img: '/images/team/fayas.png' },
   { name: 'Shahdiya', role: 'Junior 3D Visualiser', img: '/images/team/shahdiya.png' },
@@ -56,7 +55,6 @@ const team = [
   { name: 'Basith', role: '3D Visualizer', img: '/images/team/basith.webp' },
   { name: 'Abin', role: '3D Visualizer', img: '/images/team/abin.jpg' },
   { name: 'Aishwarya', role: '2D Draftsperson', img: '/images/team/aishwarya.jpg' },
-  { name: 'Ufaida', role: '3D Visualizer', img: '/images/team/ufaida.jpg' },
   { name: 'Sreejish', role: 'Project Manager', img: '/images/team/sreejish.jpg' },
   { name: 'Sameer', role: 'Detail Drawing', img: '/images/team/sameer.jpg' },
   { name: 'Jumana', role: '3D visualiser', img: '/images/team/jumana .png' },
@@ -196,7 +194,7 @@ const About = () => {
 
           <div className="row g-4 justify-content-center">
             {[
-              { value: 1850, label: 'Satisfied Clients' },
+              { value: 850, label: 'Satisfied Clients' },
               { value: 420, label: 'Projects Completed' },
               { value: 10, label: 'Years of Experience' },
             ].map((stat, i) => (

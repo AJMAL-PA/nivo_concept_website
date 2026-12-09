@@ -314,7 +314,7 @@ const Home = () => {
 
           <div className="row g-4 justify-content-center">
             {[
-              { value: 1850, label: 'Satisfied Clients' },
+              { value: 850, label: 'Satisfied Clients' },
               { value: 420, label: 'Projects Completed' },
               { value: 10, label: 'Years of Experience' },
             ].map((stat, i) => (
