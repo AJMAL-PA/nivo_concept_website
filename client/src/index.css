@@ -15,7 +15,7 @@
   --border-color: rgba(0, 0, 0, 0.08);
   --footer-bg: #C3AF9B;
   --footer-heading: #1a1615;
-  --footer-text: #ffffff;
+  --footer-text: #2a2320;
   --footer-logo-filter: brightness(0);
   --btn-bg: #1a1615;
   --btn-text: #ffffff;
@@ -793,3 +793,31 @@ body.dark-scheme,
 }
 
 
+
+/* ---------- Accessibility: touch target sizes (visual layout preserved via negative margins) ---------- */
+footer.nivo-footer ul li a,
+#extra-wrap ul li a {
+  display: inline-block;
+  min-width: 24px;
+  padding: 4px 0;
+  margin: -4px 0;
+}
+
+#extra-wrap .social-icons a {
+  display: inline-block;
+  min-width: 24px;
+  padding: 4px;
+  margin: -4px;
+  text-align: center;
+}
+
+p > a:not(.btn-main) {
+  padding: 3px 0;
+}
+
+/* Carousel pagination dots: spacing so each 8px dot has a 24px target pitch */
+.owl-theme .owl-dots .owl-dot,
+.owl-dots button.owl-dot {
+  margin-left: 9px;
+  margin-right: 9px;
+}

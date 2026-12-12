@@ -21,10 +21,10 @@ const ExtraWrap = () => {
             <div key={n} className="col-lg-6">
               <div className="hover">
                 <div className="relative overflow-hidden">
-                  <Link to="/project-single" className="d-block hover relative text-light">
-                    <img src="/images/misc/up-right-arrow.webp" className="abs w-40 p-4 z-2 top-0 end-0 hover-op-1" alt="" />
+                  <Link to="/project-single" className="d-block hover relative text-light" aria-label="View project">
+                    <img src="/images/misc/up-right-arrow.webp" className="abs w-40 p-4 z-2 top-0 end-0 hover-op-1" alt="" loading="lazy" />
                     <div className="relative overflow-hidden rounded-1">
-                      <img src={`/images/projects-wide/${n}.webp`} className="w-100 hover-scale-1-2" alt="" />
+                      <img src={`/images/projects-wide/${n}.webp`} className="w-100 hover-scale-1-2" alt={`Nivo Concepts project ${n}`} loading="lazy" decoding="async" />
                     </div>
                     <div className="gradient-edge-top op-5 h-70"></div>
                   </Link>
@@ -59,11 +59,11 @@ const ExtraWrap = () => {
         <p>Transform your home, office, or commercial space with professional interior design services tailored to your vision and lifestyle.</p>
 
         <div className="social-icons">
-          <a href="https://www.facebook.com/share/1M5sLgUxx1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.facebook.com/share/1M5sLgUxx1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i className="fa-brands fa-facebook-f"></i></a>
           {/* <a href="#"><i className="fa-brands fa-x-twitter"></i></a> */}
-          <a href="https://www.instagram.com/nivo.concepts?igsh=aTEzMHBmNjMxcTJj&utm_source=qr" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-instagram"></i></a>
+          <a href="https://www.instagram.com/nivo.concepts?igsh=aTEzMHBmNjMxcTJj&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram"></i></a>
           {/* <a href="#"><i className="fa-brands fa-youtube"></i></a> */}
-          <a href="https://wa.me/919400788258" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-whatsapp"></i></a>
+          <a href="https://wa.me/919400788258" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
         </div>
       </div>
     </div>

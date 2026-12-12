@@ -64,7 +64,7 @@ const Contact = () => {
 
   return (
     <main>
-      <a href="#" id="back-to-top"></a>
+      <a href="#" id="back-to-top" aria-label="Back to top"></a>
       <style>{`
         #contact_form .form-control {
           border: none !important;

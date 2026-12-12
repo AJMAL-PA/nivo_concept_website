@@ -631,7 +631,7 @@ const Header = () => {
               )}
             </li>
           ))}
-          <div className="nivo-nav-hover-indicator" style={hoverStyle} />
+          <li className="nivo-nav-hover-indicator" style={hoverStyle} role="presentation" aria-hidden="true" />
         </ul>
 
         {/* Header Right Actions */}

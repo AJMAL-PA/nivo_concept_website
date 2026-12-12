@@ -132,20 +132,20 @@ const FloatingSocial = () => {
       `}</style>
       
       <div className="floating-social-container">
-        <div className={`floating-main-btn ${isOverFooter ? 'over-footer' : ''}`}>
+        <div aria-hidden="true" className={`floating-main-btn ${isOverFooter ? 'over-footer' : ''}`}>
           <i className="fa-regular fa-comments"></i>
         </div>
         <div className="floating-menu">
-          <a href="https://wa.me/919400788258" target="_blank" rel="noopener noreferrer" className={`floating-item whatsapp ${isOverFooter ? 'over-footer' : ''}`} title="WhatsApp">
+          <a href="https://wa.me/919400788258" target="_blank" rel="noopener noreferrer" className={`floating-item whatsapp ${isOverFooter ? 'over-footer' : ''}`} title="WhatsApp" aria-label="WhatsApp">
             <i className="fa-brands fa-whatsapp"></i>
           </a>
-          <a href="https://www.instagram.com/nivo.concepts?igsh=aTEzMHBmNjMxcTJj&utm_source=qr" target="_blank" rel="noopener noreferrer" className={`floating-item instagram ${isOverFooter ? 'over-footer' : ''}`} title="Instagram">
+          <a href="https://www.instagram.com/nivo.concepts?igsh=aTEzMHBmNjMxcTJj&utm_source=qr" target="_blank" rel="noopener noreferrer" className={`floating-item instagram ${isOverFooter ? 'over-footer' : ''}`} title="Instagram" aria-label="Instagram">
             <i className="fa-brands fa-instagram"></i>
           </a>
-          <a href="https://www.facebook.com/share/1M5sLgUxx1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className={`floating-item facebook ${isOverFooter ? 'over-footer' : ''}`} title="Facebook">
+          <a href="https://www.facebook.com/share/1M5sLgUxx1/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className={`floating-item facebook ${isOverFooter ? 'over-footer' : ''}`} title="Facebook" aria-label="Facebook">
             <i className="fa-brands fa-facebook-f"></i>
           </a>
-          <a href="mailto:nivoconcepts@gmail.com" className={`floating-item email ${isOverFooter ? 'over-footer' : ''}`} title="Email">
+          <a href="mailto:nivoconcepts@gmail.com" className={`floating-item email ${isOverFooter ? 'over-footer' : ''}`} title="Email" aria-label="Email">
             <i className="fa-regular fa-envelope"></i>
           </a>
         </div>

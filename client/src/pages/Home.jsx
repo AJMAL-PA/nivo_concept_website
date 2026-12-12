@@ -229,7 +229,7 @@ const Home = () => {
 
   return (
     <main>
-      <a href="#" id="back-to-top"></a>
+      <a href="#" id="back-to-top" aria-label="Back to top"></a>
 
 
       <style>{`
@@ -249,8 +249,10 @@ const Home = () => {
               <div className="row">
                 <div className="col-lg-12">
                   <div className="text-center">
-                    <h1 className="fs-sm-10vw mb-0 wow fadeInLeft">Beyond Walls</h1>
-                    <h1 className="fs-sm-10vw mb-4 wow fadeInRight hero-indent" data-wow-delay=".2s">Beyond Expectations</h1>
+                    <h1 className="fs-sm-10vw mb-4">
+                      <span className="d-block wow fadeInLeft">Beyond Walls</span>
+                      <span className="d-block wow fadeInRight hero-indent" data-wow-delay=".2s">Beyond Expectations</span>
+                    </h1>
                   </div>
                 </div>
                 <div className="col-lg-12">
@@ -298,7 +300,7 @@ const Home = () => {
           <div className="row g-4 gx-5 justify-content-end align-items-center">
             <div className="col-md-4">
               <div className="relative wow zoomIn overflow-hidden rounded-1">
-                <img src="/images/misc/s1.webp" className="w-100 rounded-1 wow scaleIn" alt="" />
+                <img src="/images/misc/s1.webp" className="w-100 rounded-1 wow scaleIn" alt="Nivo Concepts luxury interior and architecture" loading="lazy" decoding="async" />
               </div>
             </div>
             <div className="col-md-4">
@@ -361,13 +363,13 @@ const Home = () => {
                   <div key={i} className="item">
                     <div className="hover">
                       <div className="relative overflow-hidden">
-                        <Link to={svc.to} className="d-block hover relative text-light">
-                          <img src="/images/misc/up-right-arrow.webp" className="abs w-80px p-20 z-2 top-0 end-0 p-4 hover-op-1" alt="" />
+                        <Link to={svc.to} className="d-block hover relative text-light" aria-label={`${svc.title} service`}>
+                          <img src="/images/misc/up-right-arrow.webp" className="abs w-80px p-20 z-2 top-0 end-0 p-4 hover-op-1" alt="" loading="lazy" />
                           <div className="abs z-4 p-4 pb-0 bottom-0 mb-0">
                             <h2 className="fs-40">{svc.title}</h2>
                           </div>
                           <div className="relative overflow-hidden rounded-1 wow scaleIn" data-wow-duration="1.5s">
-                            <img src={svc.img} className="w-100 hover-scale-1-2" alt="" />
+                            <img src={svc.img} className="w-100 hover-scale-1-2" alt={`${svc.title} service by Nivo Concepts`} loading="lazy" decoding="async" />
                           </div>
                           <div className="gradient-edge-bottom h-70"></div>
                         </Link>
@@ -475,13 +477,13 @@ const Home = () => {
                   <div key={proj.id || i} className="item">
                     <div className="hover">
                       <div className="relative overflow-hidden">
-                        <Link to={`/project-single/${proj.id}`} className="d-block hover relative text-light">
-                          <img src="/images/misc/up-right-arrow.webp" className="abs w-80px p-20 z-2 top-0 end-0 p-4 hover-op-1" alt="" />
+                        <Link to={`/project-single/${proj.id}`} className="d-block hover relative text-light" aria-label={`View project: ${proj.title}`}>
+                          <img src="/images/misc/up-right-arrow.webp" className="abs w-80px p-20 z-2 top-0 end-0 p-4 hover-op-1" alt="" loading="lazy" />
                           <div className="abs w-50 z-4 p-4 mb-0">
                             <h2 className="fs-36">{proj.title}</h2>
                           </div>
                           <div className="relative overflow-hidden rounded-1 wow scaleIn" data-wow-duration="1.5s">
-                            <img src={proj.img} className="w-100 hover-scale-1-2" alt="" style={{ aspectRatio: '16/10', objectFit: 'cover' }} />
+                            <img src={proj.img} className="w-100 hover-scale-1-2" alt={proj.title || 'Nivo Concepts project'} loading="lazy" decoding="async" style={{ aspectRatio: '16/10', objectFit: 'cover' }} />
                           </div>
                           <div className="gradient-edge-top op-5 h-70"></div>
                           <div className="extra-text abs lh-1 m-4 bottom-0 z-4 d-flex">

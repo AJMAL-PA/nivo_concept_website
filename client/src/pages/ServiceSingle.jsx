@@ -15,7 +15,7 @@ const ServiceSingle = () => {
 
   return (
     <main>
-      <a href="#" id="back-to-top"></a>
+      <a href="#" id="back-to-top" aria-label="Back to top"></a>
 
       {/* Page Header */}
       <section className="bg-dark text-light relative jarallax px-md-5 px-lg-5">
